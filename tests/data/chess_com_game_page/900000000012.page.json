@@ -1,0 +1,32 @@
+{
+ "game": {
+  "id": 900000000012,
+  "uuid": "00000000-0000-4000-a000-900000000012",
+  "isFinished": true,
+  "isRated": true,
+  "type": "chess",
+  "typeName": "Standard Chess",
+  "initialSetup": "",
+  "moveList": "mCYQgvZJbs2UpFXPhx3VjrJCsC7YkA6xoxWOiy!Tdm0SCRYRcjR7ab9Rjs8!bdTNvp98nv70pE09En1Lfo86s?N2?292lB2BofRwmlwRlmRwmlwRlm",
+  "moveTimestamps": "5965,6049,5950,6042,5914,6065,5957,6010,5960,6057,5741,5884,5776,5858,5737,5866,5602,5673,5541,5577,5563,5576,5562,5592,5416,5607,5385,5650,5273,5503,5308,5548,5178,5592,5162,5553,5105,5377,4908,5254,4948,5093,4839,4905,4763,4947,4811,4912,4589,4812,4608,4618,4439,4667,4263,4506,4312,3909",
+  "plyCount": 57,
+  "endTime": 1795433464,
+  "timeControl": {
+   "baseMs": 600000,
+   "incrementMs": 5000
+  },
+  "gameEndReason": "repetition",
+  "pgnHeaders": {
+   "Event": "Live Chess",
+   "Site": "Chess.com",
+   "Date": "2026.11.23",
+   "White": "Opponent",
+   "Black": "Test-Player",
+   "Result": "1/2-1/2",
+   "WhiteElo": 1547,
+   "BlackElo": 1516,
+   "TimeControl": "600+5",
+   "Termination": "Game drawn by repetition"
+  }
+ }
+}

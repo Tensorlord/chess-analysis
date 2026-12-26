@@ -1,0 +1,21 @@
+{
+ "uuid": "00000000-0000-4000-a000-900000000006",
+ "url": "https://www.chess.com/game/live/900000000006",
+ "end_time": 1794420216,
+ "time_class": "rapid",
+ "time_control": "600+5",
+ "rated": true,
+ "rules": "chess",
+ "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "white": {
+  "username": "Test-Player",
+  "rating": 1503,
+  "result": "checkmated"
+ },
+ "black": {
+  "username": "Opponent",
+  "rating": 1579,
+  "result": "win"
+ },
+ "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.11\"]\n[Round \"-\"]\n[White \"Test-Player\"]\n[Black \"Opponent\"]\n[Result \"0-1\"]\n[CurrentPosition \"r1b5/2pk1p1p/P1np2p1/8/N3p3/PP4PP/3PPP2/2q1KBNR w K - 0 16\"]\n[Timezone \"UTC\"]\n[ECO \"A15\"]\n[ECOUrl \"https://www.chess.com/openings/English-Opening-Anglo-Indian-Defense\"]\n[UTCDate \"2026.11.11\"]\n[UTCTime \"17:51:28\"]\n[WhiteElo \"1503\"]\n[BlackElo \"1579\"]\n[TimeControl \"600+5\"]\n[Termination \"Opponent won by checkmate\"]\n[StartTime \"17:51:28\"]\n[EndDate \"2026.11.11\"]\n[EndTime \"18:03:36\"]\n[Link \"https://www.chess.com/game/live/900000000006\"]\n\n1. c4 {[%clk 0:09:09.3]} 1... Nf6 {[%clk 0:10:02.4]} 2. Nc3 {[%clk 0:08:41.6]} 2... g6 {[%clk 0:10:06]} 3. a3 {[%clk 0:08:44.6]} 3... Nc6 {[%clk 0:09:37.6]} 4. Na4 {[%clk 0:08:43]} 4... e5 {[%clk 0:09:35.8]} 5. Qb3 {[%clk 0:08:43.7]} 5... b5 {[%clk 0:09:28.2]} 6. Qh3 {[%clk 0:08:41.4]} 6... Bh6 {[%clk 0:08:57.1]} 7. Qxh6 {[%clk 0:08:29.3]} 7... a6 {[%clk 0:08:34]} 8. Qg7 {[%clk 0:07:22.1]} 8... e4 {[%clk 0:08:35.1]} 9. Qxh8+ {[%clk 0:07:21.9]} 9... Ng8 {[%clk 0:07:33.5]} 10. cxb5 {[%clk 0:06:55.3]} 10... d6 {[%clk 0:07:16.4]} 11. Qxg8+ {[%clk 0:06:45.3]} 11... Kd7 {[%clk 0:07:08.4]} 12. b3 {[%clk 0:05:42]} 12... Qxg8 {[%clk 0:07:09.3]} 13. bxa6 {[%clk 0:04:54.8]} 13... Qh8 {[%clk 0:06:53.9]} 14. h3 {[%clk 0:04:38.1]} 14... Qxa1 {[%clk 0:06:50.9]} 15. g3 {[%clk 0:04:40]} 15... Qxc1# {[%clk 0:05:46.1]} 0-1\n"
+}

@@ -1,0 +1,21 @@
+{
+ "uuid": "00000000-0000-4000-a000-900000000005",
+ "url": "https://www.chess.com/game/live/900000000005",
+ "end_time": 1794238838,
+ "time_class": "rapid",
+ "time_control": "600+5",
+ "rated": true,
+ "rules": "chess",
+ "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "white": {
+  "username": "Opponent",
+  "rating": 1467,
+  "result": "win"
+ },
+ "black": {
+  "username": "Test-Player",
+  "rating": 1521,
+  "result": "resigned"
+ },
+ "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.09\"]\n[Round \"-\"]\n[White \"Opponent\"]\n[Black \"Test-Player\"]\n[Result \"1-0\"]\n[CurrentPosition \"rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5\"]\n[Timezone \"UTC\"]\n[ECO \"B56\"]\n[ECOUrl \"https://www.chess.com/openings/Sicilian-Defense-Open-Classical-Variation\"]\n[UTCDate \"2026.11.09\"]\n[UTCTime \"15:38:25\"]\n[WhiteElo \"1467\"]\n[BlackElo \"1521\"]\n[TimeControl \"600+5\"]\n[Termination \"Opponent won by resignation\"]\n[StartTime \"15:38:25\"]\n[EndDate \"2026.11.09\"]\n[EndTime \"15:40:38\"]\n[Link \"https://www.chess.com/game/live/900000000005\"]\n\n1. e4 {[%clk 0:10:01.9]} 1... c5 {[%clk 0:10:02.3]} 2. Nf3 {[%clk 0:10:05.1]} 2... d6 {[%clk 0:10:00.6]} 3. d4 {[%clk 0:09:56.7]} 3... cxd4 {[%clk 0:10:05.4]} 4. Nxd4 {[%clk 0:09:56.4]} 4... Nf6 {[%clk 0:10:05.4]} 5. Nc3 {[%clk 0:09:53.2]} 1-0\n"
+}

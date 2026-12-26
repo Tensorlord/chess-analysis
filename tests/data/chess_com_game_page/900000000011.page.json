@@ -1,0 +1,33 @@
+{
+ "game": {
+  "id": 900000000011,
+  "uuid": "00000000-0000-4000-a000-900000000011",
+  "isFinished": true,
+  "isRated": true,
+  "type": "chess",
+  "typeName": "Standard Chess",
+  "initialSetup": "",
+  "moveList": "kA0Kbs",
+  "moveTimestamps": "6042,5986,5949,5150",
+  "plyCount": 3,
+  "endTime": 1795209491,
+  "timeControl": {
+   "baseMs": 600000,
+   "incrementMs": 5000
+  },
+  "gameEndReason": "resigned",
+  "colorOfWinner": "white",
+  "pgnHeaders": {
+   "Event": "Live Chess",
+   "Site": "Chess.com",
+   "Date": "2026.11.20",
+   "White": "Test-Player",
+   "Black": "Opponent",
+   "Result": "1-0",
+   "WhiteElo": 1538,
+   "BlackElo": 1452,
+   "TimeControl": "600+5",
+   "Termination": "Test-Player won by resignation"
+  }
+ }
+}

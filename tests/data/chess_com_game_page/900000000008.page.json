@@ -1,0 +1,33 @@
+{
+ "game": {
+  "id": 900000000008,
+  "uuid": "00000000-0000-4000-a000-900000000008",
+  "isFinished": true,
+  "isRated": true,
+  "type": "chess",
+  "typeName": "Standard Chess",
+  "initialSetup": "",
+  "moveList": "lB2UkA92dr!Vbq8!gvVLrsWOpxYQsuLButBScu1Thp2VulVlvlSIec0SdeSKtR78nvItRtOGoE4OtU3UlbQImCUMeuTLusO4ELGypm4OqkOWLT8NmnXPnlZJlJ98kB80T0IBjzN3JI3C0~!2vCPHft6x87HA7BAtBnxSIKS!nW2ViqMEW0VU0RU3R5!iKN32zH",
+  "moveTimestamps": "6003,5944,6050,5837,5989,5759,6037,5761,5970,5782,5965,5763,6005,5806,6027,5620,5979,5330,5961,5178,5856,5052,5880,4862,5867,4644,5777,4685,5689,4477,5716,4321,5756,4292,5686,4149,5691,4195,5710,4111,5644,4152,5595,4019,5563,3746,5468,3624,5434,3433,5386,3364,5373,3303,5421,3197,5311,3165,5289,2980,5108,3022,5148,3071,5166,3101,5212,3149,5231,2988,5141,2874,5056,2877,4993,2846,5036,2571,4975,2520,4955,2233,4938,2266,4872,2314,4829,2039,4841,2068,4737,1928,4781,1898,4809,1944,4773,1861",
+  "plyCount": 97,
+  "endTime": 1794842450,
+  "timeControl": {
+   "baseMs": 600000,
+   "incrementMs": 5000
+  },
+  "gameEndReason": "resigned",
+  "colorOfWinner": "black",
+  "pgnHeaders": {
+   "Event": "Live Chess",
+   "Site": "Chess.com",
+   "Date": "2026.11.16",
+   "White": "Opponent",
+   "Black": "Test-Player",
+   "Result": "0-1",
+   "WhiteElo": 1562,
+   "BlackElo": 1493,
+   "TimeControl": "600+5",
+   "Termination": "Test-Player won by resignation"
+  }
+ }
+}

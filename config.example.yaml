@@ -1,0 +1,117 @@
+# Przykładowa konfiguracja aplikacji. Skopiuj ją do config.yaml (ten plik nie trafia do repozytorium)
+# i wpisz własne wartości, co najmniej data_dir, engine.path i chess_com.username.
+# Każdy klucz jest wymagany: kod nie ma wartości domyślnych.
+# Opis kluczy: docs/guide/configuration.md.
+server:
+  port: 8765
+
+# Katalog na dane aplikacji, poza repozytorium.
+data_dir: C:/chess-analysis-data
+
+engine:
+  path: C:/stockfish/stockfish-windows-x86-64.exe
+  # Proces na żywo analizuje wyświetlaną pozycję, proces w tle robi resztę.
+  live:
+    threads: 4
+    hash_mb: 512
+  background:
+    # Procesy w tle liczą pozycje jednej partii równolegle; razem z procesem na żywo
+    # wątków ma być nie więcej niż wątków procesora.
+    processes: 1
+    threads: 4
+    hash_mb: 512
+  build_depth: 19
+  analysis_depth: 20
+  analysis_lines: 3
+  # true: aplikacja przyjmuje ruchy partii, którą właśnie grasz, żeby przygotować jej
+  # analizę przed końcem; false: ich nie przyjmuje.
+  prepare_games_in_progress: false
+
+explorer:
+  url: https://explorer.lichess.org
+  # Przedziały 1200 i 1400 z Lichess odpowiadają w przybliżeniu 1000 z chess.com (szacunek).
+  ratings: [1200, 1400]
+  speeds: [blitz, rapid]
+  # Najmniejszy odstęp między zapytaniami; przy 2.5 s Lichess nie zwracał 429.
+  request_interval_seconds: 2.5
+
+repertoire:
+  variant_count: 5
+  split_move: 5
+  min_move: 6
+  target_move: 10
+  min_branch_share: 0.05
+  min_path_share: 0.01
+  min_own_move_share: 0.05
+  max_own_move_loss: 0.03
+  min_mistake_share: 0.03
+  opponent_mistake_loss: 0.05
+  min_move_games: 100
+  min_position_games: 50
+
+catalog:
+  # Pozycja katalogowa: po tym ruchu użytkownika w linii głównej wariantu.
+  # Między repertoire.min_move a repertoire.target_move.
+  position_move: 8
+  # Tyle Twoich partii w wariancie dodaje go do repertuaru przy budowaniu.
+  min_own_games: 3
+
+classification:
+  # Największa strata (0-1) ruchu bardzo dobrego, dobrego, niedokładności i błędu.
+  excellent_max_loss: 0.02
+  good_max_loss: 0.05
+  inaccuracy_max_loss: 0.10
+  mistake_max_loss: 0.20
+  material_loss_points: 2
+  miss_material_gain: 3
+  material_horizon_plies: 6
+  min_depth: 14
+  book_min_games: 20
+  # Wspaniały: o tyle (0-1) najlepszy ruch przewyższa drugi.
+  great_min_gap: 0.10
+  # Genialny: ofiara co najmniej tylu pionów, po której oczekiwany wynik (0-1) wynosi
+  # co najmniej brilliant_min_result, a alternatywy mniej niż brilliant_max_alternative.
+  brilliant_min_sacrifice: 2
+  brilliant_min_result: 0.50
+  brilliant_max_alternative: 0.90
+
+openings:
+  - id: english
+    name: Partia angielska
+    moves: [c4]
+    color: white
+  - id: caro-kann
+    name: Obrona Caro-Kann
+    moves: [e4, c6]
+    color: black
+
+assistant:
+  model: claude-sonnet-5-5
+
+chess_com:
+  # Konto chess.com, którego partie trafiają do zbioru.
+  username: your-chess-com-name
+  # Nazwa narzędzia w zapytaniach do chess.com, bez danych osobowych; można dopisać kontakt.
+  user_agent: chess-study-client
+  poll_seconds: 20
+  idle_poll_seconds: 60
+  idle_after_minutes: 30
+
+games:
+  # Głębokość analizy każdej pozycji zebranej partii. Zwiększenie przeanalizuje ponownie
+  # w tle wszystkie gotowe partie; głębokość 20 kosztuje około pięć razy więcej czasu
+  # na pozycję niż 16.
+  analysis_depth: 16
+  # Wartość startowa przeliczania historii w tle: analiz starszych reguł kategorii
+  # i płytszych niż analysis_depth. Przełącznik na stronie Partie zmienia ją w locie
+  # i zapamiętuje wybór w data_dir; false wstrzymuje tylko to przeliczanie, a nowe
+  # partie i „Analizuj ponownie” działają dalej.
+  reanalyse_history: true
+
+position_search:
+  # Wartości startowe zasięgu wyszukiwania pozycji w Twoich partiach; potem obowiązuje
+  # ostatni wybór zapisany w data_dir.
+  # Dni wstecz (1-90).
+  days: 30
+  # Do którego ruchu partii (1-20), razem z ruchem czarnych.
+  max_move: 15

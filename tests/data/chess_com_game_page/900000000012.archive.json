@@ -1,0 +1,21 @@
+{
+ "uuid": "00000000-0000-4000-a000-900000000012",
+ "url": "https://www.chess.com/game/live/900000000012",
+ "end_time": 1795433464,
+ "time_class": "rapid",
+ "time_control": "600+5",
+ "rated": true,
+ "rules": "chess",
+ "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "white": {
+  "username": "Opponent",
+  "rating": 1547,
+  "result": "repetition"
+ },
+ "black": {
+  "username": "Test-Player",
+  "rating": 1516,
+  "result": "repetition"
+ },
+ "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.23\"]\n[Round \"-\"]\n[White \"Opponent\"]\n[Black \"Test-Player\"]\n[Result \"1/2-1/2\"]\n[CurrentPosition \"rnr3k1/8/pppbp1pp/5p2/P1Pq3P/1P3P1P/4QN2/3RKB2 b - - 9 29\"]\n[Timezone \"UTC\"]\n[ECO \"B11\"]\n[ECOUrl \"https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack\"]\n[UTCDate \"2026.11.23\"]\n[UTCTime \"11:20:02\"]\n[WhiteElo \"1547\"]\n[BlackElo \"1516\"]\n[TimeControl \"600+5\"]\n[Termination \"Game drawn by repetition\"]\n[StartTime \"11:20:02\"]\n[EndDate \"2026.11.23\"]\n[EndTime \"11:31:04\"]\n[Link \"https://www.chess.com/game/live/900000000012\"]\n\n1. e4 {[%clk 0:09:56.5]} 1... c6 {[%clk 0:10:04.9]} 2. Nf3 {[%clk 0:09:55]} 2... d5 {[%clk 0:10:04.2]} 3. Nc3 {[%clk 0:09:51.4]} 3... g6 {[%clk 0:10:06.5]} 4. h4 {[%clk 0:09:55.7]} 4... b6 {[%clk 0:10:01]} 5. Rh3 {[%clk 0:09:56]} 5... h6 {[%clk 0:10:05.7]} 6. b3 {[%clk 0:09:34.1]} 6... dxe4 {[%clk 0:09:48.4]} 7. Nxe4 {[%clk 0:09:37.6]} 7... Qc7 {[%clk 0:09:45.8]} 8. c4 {[%clk 0:09:33.7]} 8... Bxh3 {[%clk 0:09:46.6]} 9. gxh3 {[%clk 0:09:20.2]} 9... a6 {[%clk 0:09:27.3]} 10. a4 {[%clk 0:09:14.1]} 10... Nf6 {[%clk 0:09:17.7]} 11. Qe2 {[%clk 0:09:16.3]} 11... e6 {[%clk 0:09:17.6]} 12. Nd6+ {[%clk 0:09:16.2]} 12... Qxd6 {[%clk 0:09:19.2]} 13. Bb2 {[%clk 0:09:01.6]} 13... Qd8 {[%clk 0:09:20.7]} 14. Rb1 {[%clk 0:08:58.5]} 14... Bd6 {[%clk 0:09:25]} 15. Bc3 {[%clk 0:08:47.3]} 15... O-O {[%clk 0:09:10.3]} 16. Rd1 {[%clk 0:08:50.8]} 16... Nh5 {[%clk 0:09:14.8]} 17. Nh2 {[%clk 0:08:37.8]} 17... Re8 {[%clk 0:09:19.2]} 18. f3 {[%clk 0:08:36.2]} 18... Qe7 {[%clk 0:09:15.3]} 19. Ng4 {[%clk 0:08:30.5]} 19... Qf8 {[%clk 0:08:57.7]} 20. Nf2 {[%clk 0:08:10.8]} 20... f5 {[%clk 0:08:45.4]} 21. Bg2 {[%clk 0:08:14.8]} 21... Rc8 {[%clk 0:08:29.3]} 22. Bh8 {[%clk 0:08:03.9]} 22... Ng7 {[%clk 0:08:10.5]} 23. Bxg7 {[%clk 0:07:56.3]} 23... Qxg7 {[%clk 0:08:14.7]} 24. d4 {[%clk 0:08:01.1]} 24... Qxd4 {[%clk 0:08:11.2]} 25. Bf1 {[%clk 0:07:38.9]} 25... Bg3 {[%clk 0:08:01.2]} 26. Qd2 {[%clk 0:07:40.8]} 26... Bd6 {[%clk 0:07:41.8]} 27. Qe2 {[%clk 0:07:23.9]} 27... Bg3 {[%clk 0:07:46.7]} 28. Qd2 {[%clk 0:07:06.3]} 28... Bd6 {[%clk 0:07:30.6]} 29. Qe2 {[%clk 0:07:11.2]} 1/2-1/2\n"
+}

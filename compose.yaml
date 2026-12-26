@@ -1,0 +1,62 @@
+# Aplikacja w Dockerze na tym komputerze. Opis: docs/guide/installation-and-running.md, „Running in Docker”.
+# Katalog danych tego komputera, CHESS_DATA_DIR, jest w pliku .env obok tego pliku (poza
+# repozytorium). Próba (TESTING.md) ustawia zmienne CHESS_* w środowisku polecenia,
+# które ma pierwszeństwo przed .env.
+name: chess-analysis
+
+# Wartości z config.yaml, które compose musi znać po stronie komputera. Kontener porównuje
+# je z config.yaml przy starcie i nie startuje, gdy się różnią (docker/start.py).
+x-data-dir: &data_dir "${CHESS_DATA_DIR:?wpisz CHESS_DATA_DIR, katalog danych, w pliku .env obok compose.yaml}"
+# CHESS_PORT musi być równy server.port, bo aplikacja sprawdza nagłówek Host.
+x-port: &port "${CHESS_PORT:-8765}"
+
+services:
+  app:
+    # Bez nazwy obrazu: każdy projekt Compose buduje własny, więc próba nie podmienia Twojego.
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      # Tylko pętla zwrotna komputera: inny adres wpuściłby do aplikacji sieć lokalną.
+      - host_ip: 127.0.0.1
+        published: *port
+        target: 8000
+    environment:
+      HOST_DATA_DIR: *data_dir
+      HOST_PORT: *port
+      # Daty w ćwiczeniach są datami lokalnymi.
+      TZ: Europe/Warsaw
+      LICHESS_TOKEN: ${LICHESS_TOKEN-}
+      # "yes", gdy zmienna jest ustawiona, także pusta (plik .env z linią `LICHESS_TOKEN=`
+      # to start bez tokenu na własne życzenie). Bez niej kontener nie startuje, zamiast
+      # po cichu działać bez tokenu; polecenia inne niż `up` nie zależą od tej zmiennej.
+      LICHESS_TOKEN_GIVEN: ${LICHESS_TOKEN+yes}
+    healthcheck:
+      # Strona odpowiada na porcie z config.yaml; `up --wait` czeka na ten stan.
+      test:
+        - CMD
+        - python
+        - -c
+        - "import os, urllib.request; urllib.request.urlopen('http://127.0.0.1:' + os.environ['HOST_PORT'])"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+      start_interval: 2s
+    volumes:
+      # Katalog danych na dysku komputera; zastępuje data_dir z konfiguracji.
+      - type: bind
+        source: *data_dir
+        target: /data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${CHESS_CONFIG:-./config.yaml}
+        target: /config/config.yaml
+        read_only: true
+        bind:
+          create_host_path: false
+      - claude-login:/claude
+
+volumes:
+  claude-login:

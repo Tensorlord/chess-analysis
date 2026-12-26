@@ -1,0 +1,21 @@
+{
+ "uuid": "00000000-0000-4000-a000-900000000011",
+ "url": "https://www.chess.com/game/live/900000000011",
+ "end_time": 1795209491,
+ "time_class": "rapid",
+ "time_control": "600+5",
+ "rated": true,
+ "rules": "chess",
+ "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "white": {
+  "username": "Test-Player",
+  "rating": 1538,
+  "result": "win"
+ },
+ "black": {
+  "username": "Opponent",
+  "rating": 1452,
+  "result": "resigned"
+ },
+ "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.20\"]\n[Round \"-\"]\n[White \"Test-Player\"]\n[Black \"Opponent\"]\n[Result \"1-0\"]\n[CurrentPosition \"rnbqkbnr/pppp1ppp/8/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq - 1 2\"]\n[Timezone \"UTC\"]\n[ECO \"A21\"]\n[ECOUrl \"https://www.chess.com/openings/English-Opening-Kings-English-Variation-2.Nc3\"]\n[UTCDate \"2026.11.20\"]\n[UTCTime \"21:16:26\"]\n[WhiteElo \"1538\"]\n[BlackElo \"1452\"]\n[TimeControl \"600+5\"]\n[Termination \"Test-Player won by resignation\"]\n[StartTime \"21:16:26\"]\n[EndDate \"2026.11.20\"]\n[EndTime \"21:18:11\"]\n[Link \"https://www.chess.com/game/live/900000000011\"]\n\n1. c4 {[%clk 0:10:04.2]} 1... e5 {[%clk 0:09:58.6]} 2. Nc3 {[%clk 0:09:54.9]} 1-0\n"
+}

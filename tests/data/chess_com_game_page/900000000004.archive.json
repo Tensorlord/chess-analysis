@@ -1,0 +1,21 @@
+{
+ "uuid": "00000000-0000-4000-a000-900000000004",
+ "url": "https://www.chess.com/game/live/900000000004",
+ "end_time": 1793973770,
+ "time_class": "rapid",
+ "time_control": "600+5",
+ "rated": true,
+ "rules": "chess",
+ "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "white": {
+  "username": "Opponent",
+  "rating": 1391,
+  "result": "abandoned"
+ },
+ "black": {
+  "username": "Test-Player",
+  "rating": 1505,
+  "result": "win"
+ },
+ "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.06\"]\n[Round \"-\"]\n[White \"Opponent\"]\n[Black \"Test-Player\"]\n[Result \"0-1\"]\n[CurrentPosition \"rnbqkb1r/pppp1ppp/4pn2/6B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3\"]\n[Timezone \"UTC\"]\n[ECO \"A45\"]\n[ECOUrl \"https://www.chess.com/openings/Indian-Game\"]\n[UTCDate \"2026.11.06\"]\n[UTCTime \"14:01:04\"]\n[WhiteElo \"1391\"]\n[BlackElo \"1505\"]\n[TimeControl \"600+5\"]\n[Termination \"Test-Player won - game abandoned\"]\n[StartTime \"14:01:04\"]\n[EndDate \"2026.11.06\"]\n[EndTime \"14:02:50\"]\n[Link \"https://www.chess.com/game/live/900000000004\"]\n\n1. d4 {[%clk 0:10:04.3]} 1... Nf6 {[%clk 0:10:00.4]} 2. Bg5 {[%clk 0:10:00.5]} 2... e6 {[%clk 0:10:04.7]} 0-1\n"
+}

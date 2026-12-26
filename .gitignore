@@ -1,0 +1,34 @@
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Konfiguracja tego komputera: config.yaml powstaje z config.example.yaml
+/config.yaml
+
+# Docker Compose: wartości zmiennych dla tego komputera
+.env
+
+# Narzędzia agentów i śledzenie zadań: nie należą do repozytorium
+.beads/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+
+# Sekrety
+.env.*
+*.pem
+credentials.json

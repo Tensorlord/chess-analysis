@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Analiza szachowa: wyślij partię",
+  "description": "Wysyła do lokalnej aplikacji ruchy Twojej trwającej partii z chess.com, a po kliknięciu skończoną partię.",
+  "version": "1.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv9QT0lPlzpdL6PPhg2huzYF/4xRqGbcPuDiD9Cgn52Zr92/ygfwl9B7QE16DfDPG9g9iFCxDf2KWd0UuXvjOk3mYbqXjOUgTxlol+bl+MV1rBXMK9EpMyz00rwOcLRwgLh6WqKL8jDcJY1gZ2VEu6paVlZc3yCwpEsWGvp9lDgtxmmAeVZPdRJPDiy6Mkhl65aaS+XIuBROew52x9xSfXx5dHFe5UI/L7kFETFLOX48WzCoq7FcgQQ5ao2UzZnl6C93FlZzAY5zWMUXiHktzYSRYkK3YIxS8jUsZyQECCHBEBxSaL14GuliI9iA2Cr9bKTgq970UbEujGa5VB/CGewIDAQAB",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.chess.com/play/online*", "https://www.chess.com/game/*"],
+      "js": ["addresses.js", "move_list_reader.js"]
+    }
+  ],
+  "action": {
+    "default_title": "Wyślij partię do aplikacji",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
